@@ -1,0 +1,35 @@
+<link rel="stylesheet" href="css/styles.css">
+
+<div class="card">
+  <h2 id="title">Joining...</h2>
+  <p id="status">Processing...</p>
+</div>
+
+<script src="js/api.js"></script>
+<script src="js/dummyData.js"></script>
+
+<script>
+const params = new URLSearchParams(window.location.search);
+const meetingId = params.get("id") || 1;
+
+const userId = localStorage.getItem("user_id");
+
+if (!userId) {
+  window.location.href = "signup.html";
+}
+
+async function init() {
+  const meeting = await getMeetingData(meetingId);
+
+  document.getElementById("title").innerText = meeting.title;
+
+  const res = await joinMeeting(userId, meetingId);
+
+  document.getElementById("status").innerHTML =
+    res.success
+      ? "<span class='success'>✅ Attendance Recorded</span>"
+      : "<span class='error'>❌ Failed</span>";
+}
+
+init();
+</script>

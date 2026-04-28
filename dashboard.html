@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AMAT | Intelligence Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-glow"></div>
+  <header class="navbar container">
+    <a href="index.html" class="logo">AMAT<span style="color: var(--brand-primary);">.ai</span></a>
+    <div style="display: flex; gap: 1rem;">
+       <a href="api/export.php" class="btn" style="background: rgba(255,255,255,0.05); font-size: 0.8rem;">Export Analytics</a>
+       <a href="api/google_sheets_helper.php" class="btn btn-primary" style="font-size: 0.8rem;">Sync Sheets</a>
+    </div>
+  </header>
+
+  <main class="container" style="padding: 40px 0;">
+    <div style="margin-bottom: 3rem;">
+        <span style="color: var(--brand-accent); font-weight: 600; font-size: 0.8rem; text-transform: uppercase;">Live Session Data</span>
+        <h1 style="font-size: 2.5rem; letter-spacing: -1px;">Meeting: Staff Sensitization</h1>
+        <p style="color: var(--text-secondary);">ID: <span style="color: #fff;">MTG-10922</span> | Host: Faith Moraa</p>
+    </div>
+
+    <section class="card" style="padding: 1.5rem;">
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Specialisation</th>
+            <th>Check-in Time</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Mary Kadot</strong></td>
+            <td>mary.kadot@kmfri.go.ke</td>
+            <td>Research Scientist</td>
+            <td>09:00 AM</td>
+          </tr>
+          <tr>
+            <td><strong>Ahmad Abdurahman</strong></td>
+            <td>Ahmed.w@ict.com</td>
+            <td>Technical Support</td>
+            <td>09:05 AM</td>
+          </tr>
+          <tr>
+            <td><strong>Jame Moraa</strong></td>
+            <td>James.c@helpdesk.org</td>
+            <td>Customer Relations</td>
+            <td>09:12 AM</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 AMAT Intelligence Systems.</p>
+  </footer>
+</body>
+</html>

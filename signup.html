@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AMAT | Register Profile</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-glow"></div>
+  <header class="navbar container">
+    <a href="index.html" class="logo">AMAT<span style="color: var(--brand-primary);">.ai</span></a>
+  </header>
+
+  <main class="container" style="padding: 60px 0;">
+    <section class="card" style="max-width: 600px; margin: 0 auto;">
+      <h2 style="margin-bottom: 0.5rem;">Profile Registration</h2>
+      <p style="color: var(--text-secondary); margin-bottom: 2rem;">Please provide your professional details for the attendance log.</p>
+      
+      <form action="api/profile.php" method="POST">
+        <div class="form-group">
+          <label>Full Name</label>
+          <input type="text" name="name" placeholder="John Doe" required>
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" name="email" placeholder="john@company.com" required>
+        </div>
+        <div class="form-group">
+          <label>Phone Number</label>
+          <input type="tel" name="phone" placeholder="+254..." required>
+        </div>
+        <div class="form-group">
+          <label>Specialisation</label>
+          <select name="specialisation">
+            <option value="Engineering">Software Engineering</option>
+            <option value="Management">Project Management</option>
+            <option value="Research">Scientific Research</option>
+            <option value="Legal">Legal & Compliance</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Complete Registration</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
